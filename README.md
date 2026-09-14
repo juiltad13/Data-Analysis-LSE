@@ -44,8 +44,8 @@ The voluntary, non-standardised data entry is the fundamental constraint and can
 
 | File | Contents |
 |---|---|
-| `Drwiega_Julita_DA201_Assignment_Notebook.ipynb` | Full analysis — cleaning, functions, all figures |
-| `Drwiega_Julita_DA201_Assignment_Report.pdf` | Written report with figures and references |
+| `NHS_Assignment_Notebook.ipynb` | Full analysis — cleaning, functions, all figures |
+| `NHS_Assignment_Report.pdf` | Written report with figures and references |
 
 ## Stack
 
